@@ -1,0 +1,17 @@
+,,Legitimate,Fraud
+Amount,count,284315.0,492.0
+Amount,mean,88.29,122.21
+Amount,std,250.11,256.68
+Amount,min,0.0,0.0
+Amount,25%,5.65,1.0
+Amount,50%,22.0,9.25
+Amount,75%,77.05,105.89
+Amount,max,25691.16,2125.87
+Time,count,284315.0,492.0
+Time,mean,94838.2,80746.81
+Time,std,47484.02,47835.37
+Time,min,0.0,406.0
+Time,25%,54230.0,41241.5
+Time,50%,84711.0,75568.5
+Time,75%,139333.0,128483.0
+Time,max,172792.0,170348.0

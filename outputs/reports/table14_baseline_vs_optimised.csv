@@ -1,0 +1,3 @@
+Model,Baseline_CV_F1,Optimised_Test_F1,Delta
+Logistic Regression,0.1175,0.1144,-0.0031
+Random Forest,0.8324,0.8409,0.0085

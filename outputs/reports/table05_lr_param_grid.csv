@@ -1,0 +1,4 @@
+Parameter,Values,Justification
+C,"[0.001, 0.01, 0.1, 1, 10, 100]",Inverse regularisation. Range 0.001-100 explores bias-variance trade-off across orders of magnitude.
+max_iter,"[500, 1000]",Solver iterations. 500-1000 ensures convergence for all C values.
+class_weight,"['balanced', None]",Evaluates built-in imbalance compensation vs. no weighting.

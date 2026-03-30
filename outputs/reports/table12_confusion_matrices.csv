@@ -1,0 +1,3 @@
+Model,TP,TN,FP,FN,FP=false_alarms,FN=missed_fraud
+Logistic Regression,90,55478,1386,8,1386,8
+Random Forest,74,56860,4,24,4,24

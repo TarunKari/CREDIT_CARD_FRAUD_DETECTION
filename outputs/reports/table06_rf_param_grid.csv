@@ -1,0 +1,5 @@
+Parameter,Values,Justification
+n_estimators,"[100, 300]",Number of trees. 100-300 balances variance reduction and speed.
+max_depth,"[None, 10, 20]",Tree depth limit. None risks overfit on minority class; 10-20 is appropriate.
+min_samples_leaf,"[1, 2, 4]","Min samples per leaf. Higher values smooth boundary, reduce overfit."
+class_weight,"['balanced', None]",Minority upweighting ('balanced') vs. natural class distribution.
